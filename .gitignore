@@ -1,0 +1,23 @@
+≈# Python compiled files
+*.pyc
+__pycache__/
+
+# Virtual environment
+.venv/
+
+# Django database
+db.sqlite3
+
+# Media files (user uploads)
+media/
+
+# IDE and editor folders
+.vscode/
+.idea/
+
+# MacOS hidden files
+.DS_Store
+
+# Logs
+*.log
+
